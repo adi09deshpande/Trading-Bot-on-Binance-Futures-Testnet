@@ -1,0 +1,11 @@
+﻿2026-05-10T09:16:17 | INFO     | trading_bot | Logging initialised â€” file: logs\trading_bot.log
+2026-05-10T09:16:17 | INFO     | trading_bot.cli | CLI place-order - symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop_price=None
+2026-05-10T09:16:17 | DEBUG    | trading_bot.client | Server time synced â€” offset: 244 ms
+2026-05-10T09:16:17 | INFO     | trading_bot.orders | Market order - BUY BTCUSDT qty=0.001
+2026-05-10T09:16:17 | INFO     | trading_bot.client | Placing order â€” symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2026-05-10T09:16:17 | DEBUG    | trading_bot.client | Full order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-05-10T09:16:17 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order body={'timestamp': 1778384778190, 'recvWindow': 5000, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-05-10T09:16:18 | DEBUG    | trading_bot.client | Order response: {'orderId': 13125486369, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'lZGkhR66bRvi9cchMN9DCO', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1778384778154}
+2026-05-10T09:16:18 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/order params={'timestamp': 1778384778331, 'recvWindow': 5000, 'symbol': 'BTCUSDT', 'orderId': 13125486369}
+2026-05-10T09:16:18 | INFO     | trading_bot.orders | Market order placed - orderId=13125486369 status=FILLED executedQty=0.0010 avgPrice=80799.700000
+2026-05-10T09:16:18 | INFO     | trading_bot.cli | Order placed successfully - orderId=13125486369 status=FILLED

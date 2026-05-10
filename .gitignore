@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Logs (keep the folder, not the files)
+logs/*.log
+logs/*.log.*
+!logs/market_order_example.log
+!logs/limit_order_example.log
+
+# IDE
+.vscode/
+.idea/
+*.swp

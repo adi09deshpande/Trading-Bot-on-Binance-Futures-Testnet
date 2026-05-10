@@ -1,0 +1,12 @@
+﻿2026-05-10T09:16:20 | INFO     | trading_bot | Logging initialised â€” file: logs\trading_bot.log
+2026-05-10T09:16:20 | INFO     | trading_bot.cli | CLI place-order - symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=200000.0 stop_price=None
+2026-05-10T09:16:20 | DEBUG    | trading_bot.client | Server time synced â€” offset: 238 ms
+2026-05-10T09:16:20 | INFO     | trading_bot.orders | Limit order - SELL BTCUSDT qty=0.001 price=200000.0 tif=GTC
+2026-05-10T09:16:20 | INFO     | trading_bot.client | Placing order â€” symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=200000.0
+2026-05-10T09:16:20 | DEBUG    | trading_bot.client | Full order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '200000.0', 'timeInForce': 'GTC'}
+2026-05-10T09:16:20 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order body={'timestamp': 1778384781106, 'recvWindow': 5000, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '200000.0', 'timeInForce': 'GTC'}
+2026-05-10T09:16:21 | DEBUG    | trading_bot.client | Order response: {'orderId': 13125486417, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'IIZnkL4a90VWJ3tyeBkIUr', 'price': '200000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1778384781085}
+2026-05-10T09:16:21 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/order params={'timestamp': 1778384781261, 'recvWindow': 5000, 'symbol': 'BTCUSDT', 'orderId': 13125486417}
+2026-05-10T09:16:21 | INFO     | trading_bot.orders | Limit order placed - orderId=13125486417 status=NEW price=200000.00
+2026-05-10T09:16:21 | INFO     | trading_bot.cli | Order placed successfully - orderId=13125486417 status=NEW
+2026-05-10T09:16:38 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/order params={'timestamp': 1778384798373, 'recvWindow': 5000, 'symbol': 'BTCUSDT', 'orderId': 13125486417}
